@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>放課後ばんちょう伝</title>
+<meta name="claude:search" content="A Japanese retro pixel-art belt-scrolling beat 'em up for PC, played with a game controller (keyboard also works), one or two players. Players punch, kick, throw enemies and objects, visit shops to raise stats, and fight bosses across four stages. In the spirit of 8-bit school-delinquent brawlers and action RPGs.">
+<meta name="viewport" content="width=device-width">
+<style>
+@font-face{font-family:DotJ;src:url(fonts/dotgothic16-ja.woff2) format("woff2")}
+@font-face{font-family:DotL;src:url(fonts/dotgothic16-latin.woff2) format("woff2")}
+html,body{margin:0;height:100%;background:#0b0a12;overflow:hidden}
+body{display:grid;place-items:center}
+canvas{display:block;image-rendering:pixelated;outline:none}
+#pc{display:none;position:fixed;inset:0;background:#b3262e;color:#fff;font:20px/1.7 DotL,DotJ,sans-serif;place-items:center;text-align:center;padding:24px}
+@media (hover:none) and (pointer:coarse){#pc{display:grid}}
+</style>
+</head>
+<body>
+<canvas id="screen" width="960" height="540" tabindex="0" aria-label="ゲーム画面"></canvas>
+<div id="pc"><p>このゲームはPC専用です。<br>パソコンにコントローラーをつないで遊んでください。</p></div>
+<script src="src/input.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/sprites.js"></script>
+<script src="src/stages.js"></script>
+<script src="src/fighters.js"></script>
+<script src="src/game.js"></script>
+</body>
+</html>
