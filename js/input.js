@@ -73,7 +73,8 @@ const Input = {
     y += b(13) - b(12) + !!(k.KeyS || m && k.ArrowDown) - !!(k.KeyW || m && k.ArrowUp) + T.y;
     l = Math.hypot(x, y); if (l > 1) { x /= l; y /= l; } this.x = x; this.y = y;
     const std = p && p.mapping === 'standard', cx = std ? ax(2) : 0, cy = std ? ax(3) : 0;
-    this.camX = (Math.abs(cx) > .2 ? cx * 2.4 * dt : 0) + ((k[this.camKeys[1]] ? 1 : 0) - (k[this.camKeys[0]] ? 1 : 0)) * 2 * dt - T.cam;
+    // 右に倒すと右を向く
+    this.camX = (Math.abs(cx) > .2 ? -cx * 2.4 * dt : 0) - ((k[this.camKeys[1]] ? 1 : 0) - (k[this.camKeys[0]] ? 1 : 0)) * 2 * dt - T.cam;
     this.camY = (Math.abs(cy) > .2 ? cy * 1.7 * dt : 0) + (m ? 0 : ((k.ArrowDown ? 1 : 0) - (k.ArrowUp ? 1 : 0)) * 1.4 * dt) + T.camV; T.cam = T.camV = 0;
     const now = {}; for (const n in this.cfg) { const c = this.cfg[n]; now[n] = c.pad.some(b) || c.keys.some(q => k[q]) || !!T[n] || !!this.taps[n]; this[n] = now[n]; }
     this.taps = {}; // 1フレームより短いタップも1回は拾う
