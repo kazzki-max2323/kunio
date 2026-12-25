@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>ミミまると風の島</title>
+<meta name="claude:search" content="コントローラーで遊ぶ、小さなオープンワールドの3D冒険ゲーム。うさぎのミミまるが、崖を登り、耳で滑空し、剣で戦いながら、森、湖、さばく、岩山のほこらをめぐり、岩の巨人にいどむ。明るい絵本のような島と昼夜の空。3D open world adventure, action RPG, gamepad game, 冒険ゲーム、オープンワールド。">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mochiy+Pop+One&family=M+PLUS+Rounded+1c:wght@500;800&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="world.css">
+</head>
+<body>
+<canvas id="view" aria-label="ゲーム画面"></canvas>
+<section id="hud" hidden>
+  <div class="l"><div id="hp" role="img"></div><div id="coins"></div></div>
+  <div class="r"><div class="btns"><button id="mbtn">地図</button><button id="pbtn" aria-label="ポーズ"><i></i><i></i></button></div><canvas id="mini" width="150" height="150" aria-label="まわりの地図"></canvas><div id="shards"></div></div>
+  <div id="goal"></div><div id="boss" hidden></div><div id="stam" hidden></div><div id="ask" hidden></div>
+</section>
+<section id="title">
+  <h1>ミミまると<br>風の島</h1>
+  <p id="padmsg"></p>
+  <ul class="how"></ul>
+  <div class="row"><button id="cont" class="go">つづきから</button><button id="new">はじめから</button><button class="snd">音：オン</button></div>
+</section>
+<section id="pause" class="box" hidden><h2>ひとやすみ</h2><ul class="how"></ul><div class="row"><button id="resume" class="go">つづける</button><button id="quit">タイトルへ</button><button class="snd">音：オン</button></div></section>
+<section id="mapp" class="box" hidden><div id="mapw"><canvas id="mapc" width="320" height="320"></canvas><div id="pins"></div></div><div class="side"><h2>風の島</h2><div id="mlist"></div><p class="tip">地図の丸いボタンをえらぶとワープできるよ</p><button id="mback" class="go">もどる</button></div></section>
+<section id="shop" class="box" hidden><h2>お店のタヌ</h2><p>いらっしゃい！ どんぐりと交換だよ。<span id="purse"></span></p><div id="goods"></div><div class="row"><button id="bye">またね</button></div></section>
+<section id="end" class="box" hidden><h2>風がもどった！</h2><div id="es"></div><div class="row"><button id="more" class="go">冒険をつづける</button></div></section>
+<div id="talk" hidden><b id="tname"></b><p id="ttext"></p><span id="tnext"></span></div>
+<div id="touch"><div id="stick"><i></i></div><div class="bt"><button data-k="dash">ダッシュ</button><button data-k="sword">剣</button><button data-k="jump">ジャンプ</button><button data-k="talk" id="tbtn" hidden>調べる</button></div></div>
+<div id="pop" role="status"></div><div id="wipe"></div>
+<script src="lib/three.min.js"></script>
+<script src="js/world-terrain.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/models.js"></script>
+<script src="js/input.js"></script>
+<script src="js/world-game.js"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+/* 風の島だけの見た目。共通部分は style.css */
+:root{--hot:#ff8a2b;--gold:#ffd23e}
+h1{text-shadow:0 .06em 0 #16807a,0 .1em 0 #0b4f55,0 .14em .2em #0004}h2{color:#0f6f6c}
+#title{grid-template:auto auto 1fr auto/minmax(0,1fr)}#title .row{margin-top:14px}
+#hud .l{flex-direction:column;align-items:flex-start;gap:8px}#hp{height:auto;min-height:42px;flex-wrap:wrap;padding:7px 13px;max-width:290px}
+#hud .r{flex-direction:column;align-items:flex-end;gap:8px}.btns{display:flex;gap:8px;order:2}#mbtn{pointer-events:auto;min-height:44px;padding:0 16px;border-radius:99px}
+#mini{width:140px;height:140px;border-radius:50%;border:5px solid var(--paper);box-shadow:0 4px 0 #0003}
+#shards{display:flex;gap:2px;background:#2b1a3dcc;border-radius:99px;padding:5px 10px}
+#goal{position:absolute;left:14px;top:118px;max-width:min(300px,50vw);font-size:15px;line-height:1.4;text-shadow:0 1px 3px #000c,0 0 8px #0008}
+#boss{background:#28343fe6}#boss .bar{width:min(320px,38vw);height:16px;border-radius:9px;background:#0007;overflow:hidden}#boss .bar i{display:block;height:100%;width:auto;background:#48e6d0;border-radius:9px;transition:width .2s}
+#stam{position:absolute;width:42px;height:42px;margin:-21px 0 0 34px;border-radius:50%;background:conic-gradient(#ffe04a var(--a),#0006 0);-webkit-mask:radial-gradient(circle,#0000 11px,#000 12px);mask:radial-gradient(circle,#0000 11px,#000 12px)}#stam.low{background:conic-gradient(#ff4a3d var(--a),#0006 0)}
+#ask{position:absolute;left:50%;bottom:20%;transform:translateX(-50%);background:var(--paper);color:var(--ink);border-radius:99px;padding:9px 20px;font-size:18px}
+#talk{position:fixed;left:50%;bottom:26px;transform:translateX(-50%);width:min(680px,calc(100% - 28px));background:var(--paper);border-radius:26px;padding:22px 26px 16px;cursor:pointer;box-shadow:0 0 0 6px #16807a,0 20px 40px #0005}
+#tname{position:absolute;top:-20px;left:24px;background:#16807a;color:#fff;border-radius:99px;padding:5px 18px;font:400 17px/1.4 "Mochiy Pop One",sans-serif}#ttext{margin:4px 0 8px;font-size:19px;min-height:3em}#tnext{display:block;text-align:right;font-size:14px;font-weight:800}
+#mapp{width:min(880px,calc(100% - 28px));display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:22px;align-items:center;padding:18px}
+#mapw{position:relative;width:100%;max-width:calc(100vh - 80px);justify-self:center}#mapc{width:100%;display:block;border-radius:18px}#pins>*{position:absolute;transform:translate(-50%,-50%);font-style:normal}#pins svg{width:24px;height:24px}
+.pin{width:44px;height:44px;min-height:44px;padding:0;border-radius:50%;background:#fff;display:grid;place-items:center}#pins .pin:active{transform:translate(-50%,-46%)}.todo{width:38px;height:38px;border-radius:50%;background:#2b1a3dcc;display:grid;place-items:center;color:#fff;font-weight:800;font-size:20px}.todo.b{background:#c3271c}.me svg{filter:drop-shadow(0 2px 2px #0007)}
+.side ul,#es ul{list-style:none;margin:10px 0;padding:0}.side li,#es li{display:flex;justify-content:space-between;gap:12px;padding:4px 0}.side p{margin:0;font-weight:800}.side .tip{font-size:14px;font-weight:500;margin:0 0 14px}
+#goods{display:grid;gap:12px;margin-top:12px}#goods button{display:grid;grid-template-columns:1fr auto;text-align:left;gap:2px 12px;background:#fff}#goods button:disabled{opacity:.5;cursor:default}#goods span{grid-row:2;font-weight:500;font-size:14px}#goods b{grid-row:1/3;grid-column:2;display:flex;align-items:center;gap:5px}#goods svg,#purse svg{width:24px;height:24px}#purse{display:inline-flex;align-items:center;gap:4px;margin-left:10px;font-weight:800}
+.bt{width:196px;height:180px}.bt [data-k=jump]{background:var(--gold)}.bt [data-k=sword]{right:8px;top:-12px;background:#16b0a6}.bt [data-k=dash]{left:0;bottom:0}.bt [data-k=talk]{left:14px;top:4px;background:#fff}
+@media(max-width:640px){#hp{max-width:190px;height:auto!important}#mini{width:100px;height:100px}#goal{top:104px;font-size:13px}#mapp{grid-template-columns:minmax(0,1fr);gap:12px}#mapw{max-width:52vh}#ttext{font-size:17px}h1{font-size:min(13vw,54px)}}
+@media(max-width:640px),(max-height:480px){.touching #ask{display:none}}
+@media(max-height:480px){#mini{width:92px;height:92px}#goal{top:104px}.btns{position:absolute;right:104px;top:0}#shards{position:absolute;right:104px;top:54px}}
+#mbtn{white-space:nowrap}
+@media(max-height:480px){#goal{top:114px}#boss{top:auto;bottom:14px}#boss .bar{width:26vw}}
