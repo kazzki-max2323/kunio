@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>ミミまる3Dジャンプ</title>
+<meta name="claude:search" content="コントローラーで遊ぶ3Dジャンプアクションゲーム。うさぎのミミまるを動かし、草原、雪山、マグマ城の3コースで足場をとびこえ、敵をふみ、金のにんじんを集めてゴールの鐘を目ざす。明るいおもちゃ箱のような3D画面。3D platformer, gamepad game, 3Dアクション、ジャンプゲーム。">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mochiy+Pop+One&family=M+PLUS+Rounded+1c:wght@500;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="view" aria-label="ゲーム画面"></canvas>
+
+<section id="hud" hidden>
+  <div class="l"><div id="hp" role="img"></div><div id="lives"></div></div>
+  <div class="r"><div id="medals"></div><div id="coins"></div><div id="time">0:00.0</div><button id="pbtn" aria-label="ポーズ"><i></i><i></i></button></div>
+  <div id="boss" hidden></div>
+  <div id="course"></div>
+</section>
+
+<section id="title">
+  <h1>ミミまる<br>3Dジャンプ</h1>
+  <p id="padmsg"></p>
+  <ul class="how"></ul>
+  <div id="cards"></div>
+  <button class="snd" id="s1">音：オン</button>
+</section>
+
+<section id="pause" class="box" hidden>
+  <h2>ひとやすみ</h2>
+  <ul class="how"></ul>
+  <div class="row"><button id="resume" class="go">つづける</button><button id="retry">さいしょから</button><button id="quit">コースえらび</button><button class="snd" id="s2">音：オン</button></div>
+</section>
+
+<section id="clear" class="box" hidden>
+  <h2 id="ct"></h2><div id="cs"></div>
+  <div class="row"><button id="next" class="go">つぎのコースへ</button><button id="again">もういちど</button><button id="home">コースえらび</button></div>
+</section>
+
+<div id="touch"><div id="stick"><i></i></div><div class="bt"><button data-k="act">スピン</button><button data-k="dash">ダッシュ</button><button data-k="jump">ジャンプ</button></div></div>
+<div id="pop" role="status"></div>
+<div id="wipe"></div>
+
+<script src="lib/three.min.js"></script>
+<script src="js/levels.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/models.js"></script>
+<script src="js/input.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>

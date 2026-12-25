@@ -1,0 +1,60 @@
+:root{color-scheme:light;--ink:#2b1a3d;--paper:#fff8e8;--hot:#ff5a36;--gold:#ffc928}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html,body{margin:0;height:100%;overflow:hidden;background:#2f9df0;color:var(--ink);font:500 16px/1.5 "M PLUS Rounded 1c","Hiragino Maru Gothic ProN","Yu Gothic",sans-serif;user-select:none;-webkit-user-select:none}
+#view{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none}
+h1,h2,#course,#boss span,#pop{font-family:"Mochiy Pop One","M PLUS Rounded 1c",sans-serif;font-weight:400}
+button{font:800 16px/1.2 inherit;font-family:inherit;color:var(--ink);background:var(--paper);border:0;border-radius:16px;min-height:48px;padding:10px 18px;cursor:pointer;box-shadow:0 5px 0 #0003;touch-action:manipulation}
+button:focus{outline:5px solid var(--gold);outline-offset:3px}
+button:active{transform:translateY(3px);box-shadow:0 2px 0 #0003}
+kbd{display:inline-block;font:800 14px/1 inherit;font-family:inherit;background:var(--ink);color:#fff;border-radius:99px;padding:6px 10px;margin-right:4px}
+svg{display:block}.off{filter:grayscale(1) brightness(.4);opacity:.4}
+
+#title{position:fixed;inset:0;display:grid;grid-template:auto auto 1fr auto/minmax(0,1fr);padding:clamp(18px,4vw,48px);pointer-events:none;overflow-y:auto}
+#title>*{pointer-events:auto}
+h1{margin:0;font-size:clamp(36px,min(7.6vw,11.5vh),92px);line-height:1.05;color:#fff;text-shadow:0 .06em 0 var(--hot),0 .1em 0 #a82a12,0 .14em .2em #0004;-webkit-text-stroke:.02em #fff}
+#padmsg{margin:20px 0 0;justify-self:start;background:var(--gold);border-radius:99px;padding:7px 18px;font-weight:800}
+#padmsg.ok{background:#fff}
+.how{list-style:none;margin:0;padding:0;display:grid;gap:7px;align-content:start}
+.how li{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px}.how span{flex:none;min-width:112px}
+#title .how{margin-top:12px;justify-self:start;align-self:start;background:#fff8e8e8;border-radius:20px;padding:14px 18px;font-size:15px}
+#cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;max-width:820px;margin-top:16px}
+#cards button{background:var(--c);color:#fff;text-align:left;padding:14px 16px;border-radius:20px;display:grid;gap:5px;justify-items:start}
+#cards strong{font:400 clamp(16px,2.2vw,22px)/1.2 "Mochiy Pop One",sans-serif}
+#cards small{font-size:13px;font-weight:800;line-height:1.35}
+#cards button:disabled{background:#5b6b82;cursor:default}
+.m{display:flex;gap:3px;background:#fff;border-radius:99px;padding:3px 8px}.m svg{width:22px;height:22px}
+#s1{position:absolute;top:clamp(14px,3vw,30px);right:clamp(14px,3vw,30px)}
+
+#hud{position:fixed;inset:0;pointer-events:none;padding:16px;color:#fff;font-weight:800}
+#hud .l,#hud .r{position:absolute;top:14px;display:flex;align-items:center;gap:10px}.l{left:14px}.r{right:14px}
+#hp,#medals,#lives,#coins,#time{display:flex;align-items:center;gap:4px;background:#2b1a3dcc;border-radius:99px;height:42px;padding:0 13px;font-size:19px;font-variant-numeric:tabular-nums}
+#hud svg{width:27px;height:27px}#hud .off{filter:grayscale(1) brightness(1.5);opacity:.5}
+#pbtn{pointer-events:auto;min-height:44px;width:44px;padding:0;display:flex;gap:5px;align-items:center;justify-content:center;border-radius:50%}#pbtn i{width:5px;height:17px;border-radius:3px;background:var(--ink)}
+#boss{position:absolute;left:50%;top:68px;transform:translateX(-50%);display:flex;gap:7px;align-items:center;background:#6a1f8ce6;border-radius:99px;padding:8px 18px;white-space:nowrap}
+#boss span{margin-right:6px}#boss i{width:36px;height:15px;border-radius:9px;background:#0005}#boss i.on{background:#ff8ae0}
+#course{position:absolute;left:0;right:0;top:30%;text-align:center;font-size:clamp(30px,6vw,60px);line-height:1.2;text-shadow:0 4px 0 #0006;opacity:0}
+#course b{display:block;font-size:.45em;font-weight:400}#course small{display:block;font:800 clamp(14px,2vw,19px)/1.6 "M PLUS Rounded 1c",sans-serif;text-shadow:0 2px 3px #000a}
+#course.on{animation:c 3s both}@keyframes c{0%{opacity:0;transform:scale(.7)}12%,80%{opacity:1;transform:none}to{opacity:0}}
+
+.box{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);width:min(520px,calc(100% - 28px));max-height:calc(100% - 28px);overflow-y:auto;background:var(--paper);border-radius:28px;padding:24px;box-shadow:0 0 0 7px var(--hot),0 24px 50px #0006}
+#clear{top:auto;bottom:22px;transform:translateX(-50%)}
+@media(min-aspect-ratio:11/10){#clear{left:auto;right:clamp(20px,5vw,80px);bottom:auto;top:50%;transform:translateY(-50%);width:min(440px,54%)}}
+h2{margin:0 0 14px;font-size:32px;line-height:1.1;color:#cf3714}
+#cs p{margin:8px 0}#cs .m{display:inline-flex;background:#fff}#cs .m svg{width:36px;height:36px}
+.row{display:flex;flex-wrap:wrap;gap:14px;margin-top:20px;padding:0 4px 6px}.row button{background:#fff}.row .go{background:var(--hot);color:#2b0d05}
+
+#pop{position:fixed;left:50%;bottom:16%;transform:translate(-50%,20px);background:var(--paper);border-radius:99px;padding:10px 24px;font-size:18px;opacity:0;transition:.2s;pointer-events:none;max-width:94vw;text-align:center}
+#pop.on{opacity:1;transform:translate(-50%,0)}
+#wipe{position:fixed;left:50%;top:50%;width:240vmax;height:240vmax;border-radius:50%;transform:translate(-50%,-50%);box-shadow:0 0 0 240vmax var(--ink);pointer-events:none;transition:.42s cubic-bezier(.6,0,.4,1)}
+#wipe.on{width:0;height:0}
+
+#touch{position:fixed;inset:auto 0 0;height:0;display:none}.touching #touch.live{display:block}
+#stick{position:absolute;left:20px;bottom:24px;width:138px;height:138px;border-radius:50%;background:#fff5;border:4px solid #fff9;touch-action:none;display:grid;place-items:center}#stick i{width:62px;height:62px;border-radius:50%;background:var(--paper);box-shadow:0 4px 0 #0003}
+.bt{position:absolute;right:16px;bottom:24px;width:182px;height:164px}.bt button{position:absolute;border-radius:50%;padding:0;font-size:13px;width:76px;height:76px;touch-action:none;opacity:.92}
+.bt [data-k=jump]{right:0;bottom:0;width:94px;height:94px;background:var(--hot);color:#2b0d05;font-size:15px}.bt [data-k=dash]{left:0;bottom:0}.bt [data-k=act]{right:8px;top:-16px;background:var(--gold)}
+
+@media(max-width:640px){#hud .l{flex-direction:column;align-items:flex-start;gap:6px}#hud .r{gap:6px;flex-wrap:wrap;justify-content:flex-end;max-width:62vw}#hud .r #time{order:5}#hp,#medals,#lives,#coins,#time{height:36px;font-size:16px;padding:0 10px}#hud svg{width:22px;height:22px}
+#title{padding:18px 14px}h1{font-size:min(11.5vw,48px)}#s1{top:auto!important;bottom:178px}#title .how{font-size:14px;padding:10px 12px;gap:5px}.how span{min-width:92px}#cards{gap:8px}#cards button{padding:10px;border-radius:15px;align-content:space-between}#cards strong{font-size:15px}.m{padding:3px 5px}.m svg{width:18px;height:18px}#s1{top:12px;right:12px;min-height:44px;padding:8px 12px;font-size:14px}#padmsg{margin-top:12px;font-size:14px}}
+@media(max-height:800px){h1{font-size:clamp(28px,min(8.5vh,11.5vw),60px)}#padmsg{margin-top:10px;padding:4px 14px;font-size:14px}#title .how{font-size:13px;gap:3px;padding:8px 12px;margin-top:8px}kbd{padding:4px 8px;font-size:13px}#cards{margin-top:8px}#cards button{padding:8px 14px}#title{padding:14px 22px}}
+@media(prefers-reduced-motion:reduce){#course.on{animation-timing-function:step-end}#pop,#wipe{transition:none}}
