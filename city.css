@@ -1,0 +1,14 @@
+:root{color-scheme:dark}*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+html,body{margin:0;height:100%;overflow:hidden;background:#0b0d18;color:#fff;font:500 16px/1.5 "Zen Kaku Gothic New","Hiragino Sans","Yu Gothic",sans-serif;user-select:none;-webkit-user-select:none}
+#view{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none}
+#load{position:fixed;inset:0;display:grid;place-items:center;background:#0b0d18;font-size:20px}
+header{position:fixed;left:0;right:0;top:0;display:flex;justify-content:space-between;align-items:center;padding:16px 20px;pointer-events:none}h1{margin:0;font-size:20px;font-weight:700;text-shadow:0 1px 6px #000a}
+button{pointer-events:auto;font:700 15px/1.2 inherit;font-family:inherit;color:#fff;background:#10131fb8;border:1px solid #ffffff40;border-radius:8px;min-height:46px;padding:10px 16px;cursor:pointer;touch-action:manipulation}button:hover{background:#262b3fd0}button:focus-visible{outline:3px solid #ffd27a;outline-offset:2px}
+button[aria-pressed=true]{background:#fff;color:#12141d;border-color:#fff}
+footer{position:fixed;left:0;right:0;bottom:0;padding:16px 20px;display:grid;gap:12px;pointer-events:none;background:linear-gradient(#0000,#0009)}.row,#moods{display:flex;gap:8px;flex-wrap:wrap}.row{justify-content:space-between}#auto{background:#d3223a;border-color:#ff7486}
+#hint{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;font-weight:700;text-shadow:0 1px 4px #000}#hint span{white-space:nowrap}kbd{font:700 13px/1 inherit;font-family:inherit;background:#fff;color:#12141d;border-radius:5px;padding:4px 7px;margin-right:5px;display:inline-block}
+#spd{position:fixed;right:22px;bottom:112px;font-size:18px;font-weight:700;text-shadow:0 1px 8px #000}#spd b{font-size:60px;line-height:1;font-variant-numeric:tabular-nums}
+.clean header,.clean footer,.clean #spd{display:none}
+#touch{display:none}.touching #touch.live{display:block}#stick{position:fixed;left:20px;bottom:150px;width:124px;height:124px;border-radius:50%;background:#fff2;border:2px solid #fff6;touch-action:none;display:grid;place-items:center}#stick i{width:54px;height:54px;border-radius:50%;background:#fffc}.bt{position:fixed;right:16px;bottom:150px;display:flex;gap:12px}.bt button{width:86px;height:86px;border-radius:50%;padding:0;font-size:13px;touch-action:none}.touching #spd{bottom:auto;top:70px}
+@media(max-width:640px){h1{font-size:17px}button{padding:10px 12px;font-size:14px}}@media(max-height:480px){#stick,.bt{bottom:86px}footer{padding:10px 14px}#spd{bottom:86px}}
+kbd{text-shadow:none}#hint{padding-right:170px}.touching #hint{padding-right:0}@media(max-width:640px){#spd{bottom:auto;top:70px}#hint{padding-right:0}}

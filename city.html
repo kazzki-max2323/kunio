@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>海ぞいの街ドライブ</title>
+<meta name="claude:search" content="海ぞいの日本風の街を車で走る3Dの映像デモ。雨の夜のネオンがぬれた道路に映り、夕焼けの海、朝もやの街へとボタンで空気が変わる。ながめるだけの自動運転と、コントローラーでの運転ができる。リアル寄りの光と反射。3D driving demo, neon city, wet road reflections, sunset, fog.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;800;900&family=Zen+Kaku+Gothic+New:wght@500;700&display=swap">
+<link rel="stylesheet" href="city.css">
+</head>
+<body>
+<canvas id="view" aria-label="街の映像"></canvas>
+<div id="load">街を組み立てています</div>
+<header><h1>海ぞいの街ドライブ</h1><button id="snd">音：オン</button></header>
+<div id="spd" hidden><b>0</b> km/h</div>
+<footer><div id="hint"></div><div class="row"><div id="moods"></div><button id="auto">運転する</button></div></footer>
+<div id="touch"><div id="stick"><i></i></div><div class="bt"><button data-k="brake">ブレーキ</button><button data-k="gas">アクセル</button></div></div>
+<script src="lib/three.min.js"></script>
+<script src="js/input.js"></script>
+<script src="js/city.js"></script>
+</body>
+</html>
